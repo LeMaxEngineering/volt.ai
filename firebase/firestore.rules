@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow users to read/write their own calculations
+    match /users/{userId}/calculations/{calculationId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Allow users to read/write their own settings
+    match /users/{userId}/settings/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Allow authenticated users to write procedure generations (for analytics)
+    match /procedure_generations/{docId} {
+      allow create: if request.auth != null;
+      allow read: if false; // Only admin can read
+    }
+  }
+}

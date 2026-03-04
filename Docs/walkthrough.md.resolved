@@ -1,0 +1,19 @@
+# Walkthrough: Volt.AI Research and Media Assets
+
+I have completed the research and asset creation for Volt.AI. Due to the `notebooklm` MCP server being temporarily unreachable via the command line, I have generated these deliverables as documentation artifacts for your review.
+
+## Completed Assets
+
+1.  **Comparative Research**: A detailed comparison of Volt.AI against major competitors like *Electrical Calc Elite* and *QuickNEC*. 
+    - [volt_ai_comparison.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_comparison.md)
+2.  **Introductory Presentation**: A structured content outline for an introductory presentation, including a high-tech visual mockup.
+    - [volt_ai_presentation.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_presentation.md)
+3.  **Video Overview Script**: A 90-second script for a promotional video walkthrough of the app's features.
+    - [volt_ai_video_script.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_video_script.md)
+
+## Visual Assets
+![Volt.AI Mockup](/C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_presentation_mockup_1772510019772.png)
+*High-tech dashboard mockup generated for the presentation.*
+
+## Note on NotebookLM
+The MCP configuration for `notebooklm` is present, but the server module was not found in the current environment's Python path. If you wish to import these documents into NotebookLM, you may need to manually upload the generated [.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/872eb199-e88b-4895-a392-aba536af40b7/task.md) files to the NotebookLM web interface or ensure the MCP server is correctly started in the Antigravity UI.

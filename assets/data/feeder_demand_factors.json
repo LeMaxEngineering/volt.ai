@@ -1,0 +1,27 @@
+{
+  "description": "Article 215/220 demand and diversity factors for feeder sizing",
+  "defaults": {
+    "continuous_multiplier": 1.25
+  },
+  "categories": {
+    "general": [
+      { "max_kva": 50, "factor": 1.0 },
+      { "max_kva": 100, "factor": 0.9 },
+      { "max_kva": 500, "factor": 0.85 },
+      { "max_kva": 1000, "factor": 0.8 },
+      { "max_kva": 999999, "factor": 0.75 }
+    ],
+    "dwelling": [
+      { "max_kva": 10, "factor": 1.0 },
+      { "max_kva": 35, "factor": 0.9 },
+      { "max_kva": 120, "factor": 0.8 },
+      { "max_kva": 999999, "factor": 0.7 }
+    ],
+    "lighting": [
+      { "max_kva": 20, "factor": 1.25 },
+      { "max_kva": 50, "factor": 1.15 },
+      { "max_kva": 100, "factor": 1.05 },
+      { "max_kva": 999999, "factor": 1.0 }
+    ]
+  }
+}

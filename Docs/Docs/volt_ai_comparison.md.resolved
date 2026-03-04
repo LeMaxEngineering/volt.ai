@@ -1,0 +1,28 @@
+# Comparative Research: Volt.AI vs. Competitors
+
+This research compares **Volt.AI** with popular electrical calculation applications based on the National Electrical Code (NEC).
+
+## Overview of Volt.AI
+
+**Volt.AI** is a cutting-edge Flutter-based application designed for electrical engineers and electricians. Its standout feature is the **AI Blueprint Scanner**, which leverages AI to extract data from unifilar diagrams and auto-populate calculations.
+
+## Comparison Table
+
+| Feature | Volt.AI | Electrical Calc Elite | QuickNEC | Ugly's Electrical |
+| :--- | :--- | :--- | :--- | :--- |
+| **Input Method** | AI Blueprint Scanning + Manual | Manual Tabular Entry | Manual Tabular Entry | Reference Tables + Manual |
+| **NEC Compliance** | Multi-edition (BETA) | 2023, 2020, 2017... | 2023 | 2023, 2020... |
+| **Project Org** | Workspace-based | Simple List | Session-based | Reference-based |
+| **Calculations** | Motor, Feeder, Volt Drop | Comprehensive | Essential | Basic |
+| **Platform** | Mobile / Web | iOS / Android | iOS / Android | iOS / Android |
+| **Unique Selling Point** | AI Data Extraction | Massive reference library | High-speed, offline | "Electrician's Bible" |
+
+## Key Insights
+
+1. **Efficiency**: Volt.AI significantly reduces data entry time by automating the extraction of circuit information from unifilar diagrams—a feature not commonly found in traditional calculators.
+2. **Modern UX**: Unlike older apps that prioritize tables, Volt.AI uses a dashboard-centric design with gradients and animations, catering to a premium user experience.
+3. **Data Accuracy**: While traditional apps rely solely on user input, Volt.AI's AI pipeline provides a second layer of verification by "reading" the physical blueprints.
+
+## Conclusion
+
+Volt.AI positions itself as a premium, AI-driven alternative to traditional manual calculators. While competitors like *Electrical Calc Elite* offer deeper legacy support, Volt.AI's focus on automation and project management makes it superior for large-scale audits and complex unifilar documentation.

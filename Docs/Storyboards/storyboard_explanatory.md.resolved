@@ -1,0 +1,22 @@
+# Storyboard: Volt.AI Explanatory Video (User Guide)
+
+**Objective:** Detailed feature walkthrough based on the User Manual.
+
+| Step | Visual (Screenshot Reference) | Instruction Focus | Audio (VO) |
+| :--- | :--- | :--- | :--- |
+| **Intro** | [07_DIsclaimer.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/07_DIsclaimer.png) | Safety first. | "Welcome to Volt.AI. Before we start, always review the legal safety disclaimer." |
+| **Set Up** | [06_Configuration.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/06_Configuration.png) | Setting NEC Edition/Language. | "First, configure your workspace. Choose your NEC edition and conductor materials." |
+| **Workspace**| [02_Projects.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/02_Projects.png) | Creating a new project. | "Organize your work by project. Group calculations for comprehensive site audits." |
+| **Motors** | [03_Motor_Calculation.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/03_Motor_Calculation.png)| Art. 430 compliance. | "For motor circuits, enter HP and voltage. Volt.AI sizes your breakers and conduit per Article 430." |
+| **Feeders** | [04_Feeder_Calculation.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/04_Feeder_Calculation.png)| Load demand factors. | "Calculate feeder loads effortlessly. Apply demand factors automatically for general or dwelling loads." |
+| **Analysis** | [05_Voltage_Drop.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/05_Voltage_Drop.png) | FPN 210.19 compliance. | "Analyze voltage drop to ensure efficiency. The app suggests the best AWG size for your run length." |
+| **Reporting**| [01_Dashboard.png](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/assets/images/app/01_Dashboard.png) | Exporting PDF. | "Finally, export your technical reports. Each PDF includes full NEC citations for professional sign-off." |
+
+---
+
+### Music Recommendation:
+Clean, corporate acoustic or soft lo-fi beats—non-intrusive.
+
+### Visual Effects (VFX):
+- **Cursor/Tapping Highlights**: Circular glow where the user should tap.
+- **Text Callouts**: Labels pointing to specific NEC table references (e.g., "Table 310.16").

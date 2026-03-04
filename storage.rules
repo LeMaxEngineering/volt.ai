@@ -1,0 +1,37 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function to check if user owns the resource
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // User uploaded diagrams - only the owner can read/write
+    match /users/{userId}/projects/{projectId}/diagrams/{fileName} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId) 
+                   && request.resource.size < 10 * 1024 * 1024  // Max 10MB
+                   && (request.resource.contentType.matches('image/.*') 
+                       || request.resource.contentType == 'application/pdf'); // Images or PDFs
+    }
+    
+    // User uploaded nameplates - only the owner can read/write
+    match /users/{userId}/nameplates/{fileName} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId)
+                   && request.resource.size < 10 * 1024 * 1024  // Max 10MB
+                   && request.resource.contentType.matches('image/.*'); // Only images
+    }
+    
+    // Deny all other access by default
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

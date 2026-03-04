@@ -1,0 +1,18 @@
+[
+  {
+    "origin": [
+      "http://localhost:7990",
+      "http://127.0.0.1:7990"
+    ],
+    "method": ["GET", "POST", "PUT", "HEAD", "DELETE", "PATCH", "OPTIONS"],
+    "responseHeader": [
+      "Content-Type",
+      "X-Goog-Upload-Command",
+      "X-Goog-Upload-Header-Content-Length",
+      "X-Goog-Upload-Header-Content-Type",
+      "X-Goog-Upload-Protocol",
+      "Authorization"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]

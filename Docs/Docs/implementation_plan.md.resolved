@@ -1,0 +1,36 @@
+# Volt.AI Research and Media Creation Plan
+
+This plan outlines the steps to perform comparative research, create a presentation, and draft a video overview for Volt.AI using NotebookLM (or markdown as a fallback).
+
+## Proposed Actions
+
+### 1. Comparative Research
+- **Goal**: Compare Volt.AI with similar apps (Electrical Calc Elite, QuickNEC, etc.).
+- **Content**: Contrast Volt.AI's unique AI Blueprint Scanner with the tabular input methods of traditional apps.
+- **Output**: A new notebook/document with a detailed comparison table.
+
+### 2. Introductory Presentation
+- **Goal**: Introduce Volt.AI to potential users.
+- **Structure**:
+    - Title: Volt.AI - The Future of Electrical Audits.
+    - Problem: Manual entry of diagrams is error-prone and slow.
+    - Solution: AI-powered blueprint scanning and NEC-compliant calculations.
+    - Features: Project management, PDF reports, multiple code editions.
+- **Output**: Presentation outline/content.
+
+### 3. Video Overview Script
+- **Goal**: Provide a walkthrough of the app's value proposition.
+- **Scenes**:
+    - Intro: High-tech look, "Volt.AI Dashboard."
+    - Demo: Scanning a unifilar diagram.
+    - Result: Auto-populated feeder and motor calculations.
+    - Outro: Effortless compliance and professional reporting.
+
+## Verification Plan
+
+### Automated Steps
+- Verify if `notebooklm` MCP tools become available.
+- If tools are unavailable, generate the assets as markdown files for the user to review.
+
+### Manual Verification
+- Ask the user to review the generated research and media outlines.

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "771674839318",
+    "project_id": "voltai-e42e7",
+    "storage_bucket": "voltai-e42e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771674839318:android:69d612bf548bdc6055d837",
+        "android_client_info": {
+          "package_name": "com.lemax.voltai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrajsE9H_EbWIsY1Y9AvJqmmnVWcj4o-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,33 @@
+# Walkthrough: Volt.AI Research and Media Assets
+
+I have completed the research and asset creation for Volt.AI. Due to the `notebooklm` MCP server being temporarily unreachable via the command line, I have generated these deliverables as documentation artifacts for your review.
+
+## Completed Assets
+
+1.  **Comparative Research**: A detailed comparison of Volt.AI against major competitors like *Electrical Calc Elite* and *QuickNEC*. 
+    - [volt_ai_comparison.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_comparison.md)
+2.  **Introductory Presentation**: A structured content outline for an introductory presentation, including a high-tech visual mockup.
+    - [volt_ai_presentation.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_presentation.md)
+3.  **Video Overview Script**: A 90-second script for a promotional video walkthrough of the app's features.
+    - [volt_ai_video_script.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_video_script.md)
+
+## NEW: Multimedia Assets for Publicity & Training
+
+I have created two dedicated storyboards and a source document tailored for NotebookLM generation:
+
+1.  **Publicity Video Storyboard**: High-energy teaser using the main dashboard and calculation screenshots.
+    - [storyboard_publicity.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/storyboard_publicity.md)
+2.  **Explanatory Video Storyboard**: Feature-by-feature walkthrough based on the User Manual.
+    - [storyboard_explanatory.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/storyboard_explanatory.md)
+3.  **NotebookLM Source Narrative**: A consolidated "Super-Document" optimized to trigger high-quality Audio Overviews (Podcasts) in NotebookLM.
+    - [notebooklm_source_narrative.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/notebooklm_source_narrative.md)
+
+## Visual Assets
+![Volt.AI Mockup](/C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/volt_ai_presentation_mockup_1772510019772.png)
+*High-tech dashboard mockup generated for the presentation.*
+
+## Instructions for NotebookLM
+1.  Open [NotebookLM](https://notebooklm.google.com/).
+2.  Upload [User_Manual_EN.md](file:///d:/cg/Desarrollos/Volt.AI/volt_ai/docs/usermanual/User_Manual_EN.md) and the new [notebooklm_source_narrative.md](file:///C:/Users/Carlos/.gemini/antigravity/brain/bde81d8a-dcfb-47d8-a63b-0e4d5ee3bbcb/notebooklm_source_narrative.md).
+3.  Select **Audio Overview** -> **Generate** to create a deep-dive podcast discussion about Volt.AI.
+4.  Use the `storyboard` files as a visual guide to sync with the generated audio.
